@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Контакти</h1>
+    <h2>Форма для коментарів</h2>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="info.html">Про сайт</a></li>
+      <li><a href="gallery.html">Галерея</a></li>
+      <li><a href="form.html">Контакти</a></li>
+    </ul>
+  </nav>
+  <main class="content">
+    <form class="comment-form" action="#" method="post" name="comment" id="comment">
+      <label for="author">Ім’я</label>
+      <input type="text" name="author" id="author" required>
+      <label for="email">Пошта</label>
+      <input type="email" name="email" id="email" required>
+      <label for="comment-text">Коментар</label>
+      <textarea name="comment" id="comment-text" cols="48" rows="8" required></textarea>
+      <input type="submit" id="submit" value="Надіслати">
+    </form>
+    <p class="note">Це навчальна форма: для реального надсилання коментарів потрібен сервер.</p>
+  </main>
+  <footer><p>Copyright 2026</p></footer>
+</body>
+</html>
